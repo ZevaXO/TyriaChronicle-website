@@ -1,13 +1,13 @@
 {
-  "manualVersion": "0.2.26",
-  "manualReviewed": "2026-11-17",
-  "installationVersion": "0.2.26",
-  "installationReviewed": "2026-11-17",
+  "manualVersion": "0.2.29",
+  "manualReviewed": "2026-12-05",
+  "installationVersion": "0.2.29",
+  "installationReviewed": "2026-12-05",
   "advisories": [
     {
       "title": "Upgrading from 0.2.15–0.2.22",
       "text": "Close Guild Wars 2 and install the latest beta ZIP manually. Those older versions can crash or hang while unloading. Replace only TyriaChronicle.dll and keep your settings folder.",
-      "url": "https://github.com/ZevaXO/TyriaChronicle-beta/releases/tag/v0.2.26"
+      "url": "https://github.com/ZevaXO/TyriaChronicle-beta/releases/tag/v0.2.29"
     }
   ]
 }
