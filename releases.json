@@ -1,5 +1,14 @@
 [
   {
+    "tag": "v0.2.37",
+    "version": "0.2.37",
+    "name": "Tyria Chronicle 0.2.37-beta",
+    "date": "2026-12-13T20:14:34Z",
+    "url": "https://github.com/ZevaXO/TyriaChronicle-beta/releases/tag/v0.2.37",
+    "download": "https://github.com/ZevaXO/TyriaChronicle-beta/releases/download/v0.2.37/TyriaChronicle-0.2.37-beta-windows-x64.zip",
+    "body": "Smaller reminder popup with Snooze all 30 min."
+  },
+  {
     "tag": "v0.2.36",
     "version": "0.2.36",
     "name": "Tyria Chronicle 0.2.36-beta",
